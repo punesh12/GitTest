@@ -22,7 +22,7 @@ interface Product {
 const tableData: Product[] = [
   {
     id: 1,
-    name: 'MacBook Pro 13”',
+    name: "MacBook Pro 13”",
     variants: "2 Variants",
     category: "Laptop",
     price: "$2399.00",
@@ -159,7 +159,7 @@ export default function RecentOrders() {
 
           {/* Table Body */}
           <TableBody className="divide-y divide-gray-100 dark:divide-gray-800">
-            {tableData.map((product) => (
+            {tableData.map(product => (
               <TableRow key={product.id}>
                 <TableCell className="py-3">
                   <div className="flex items-center gap-3">
@@ -193,8 +193,8 @@ export default function RecentOrders() {
                       product.status === "Delivered"
                         ? "success"
                         : product.status === "Pending"
-                        ? "warning"
-                        : "error"
+                          ? "warning"
+                          : "error"
                     }
                   >
                     {product.status}
